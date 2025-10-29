@@ -1,0 +1,29 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="90" fill="#48bb78" opacity="0.1"/>
+  <g transform="translate(100, 100)">
+    <!-- Spray bottle -->
+    <rect x="-15" y="-20" width="30" height="40" rx="5" fill="#48bb78"/>
+    <rect x="-10" y="-30" width="20" height="12" rx="3" fill="#38a169"/>
+    
+    <!-- Spray particles -->
+    <g opacity="0.7">
+      <circle cx="-25" cy="-35" r="2" fill="#48bb78">
+        <animate attributeName="cx" values="-25;-35" dur="1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-15" cy="-40" r="2" fill="#48bb78">
+        <animate attributeName="cx" values="-15;-25" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="-5" cy="-38" r="2" fill="#48bb78">
+        <animate attributeName="cx" values="-5;-15" dur="1.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="1.1s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    
+    <!-- Sparkle -->
+    <path d="M25,10 L28,15 L33,13 L28,18 L30,23 L25,20 L20,23 L22,18 L17,13 L22,15 Z" fill="#48bb78" opacity="0.6">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

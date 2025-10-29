@@ -1,0 +1,13 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="90" fill="#f6ad55" opacity="0.1"/>
+  <g transform="translate(100, 100)">
+    <!-- Lightning bolt -->
+    <path d="M-10,-40 L-20,0 L10,5 L0,40 L20,-5 L-10,-10 Z" fill="#f6ad55"/>
+    
+    <!-- Glow effect -->
+    <circle cx="0" cy="0" r="50" fill="#f6ad55" opacity="0.15">
+      <animate attributeName="r" values="50;55;50" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.25;0.15" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
