@@ -75,7 +75,12 @@ const firebaseConfig = {
 npm run dev
 ```
 
-The app will open at: `http://localhost:5173`
+The app will open at: `http://localhost:5173` (locally).
+
+When you deploy to Render, your site will be available at the Render URL
+(for example `https://your-app.onrender.com`). Be sure to add the project's
+VITE_* environment variables in the Render service settings so Firebase and
+other config values work in production.
 
 ### 6. Test the Application
 

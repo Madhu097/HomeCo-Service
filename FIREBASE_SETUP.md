@@ -159,7 +159,12 @@ You can create these collections manually or they'll be created automatically wh
 
 ### Step 8: Test Your Setup
 1. Restart your dev server: `npm run dev`
-2. Navigate to `http://localhost:5173`
+2. Open the app locally at `http://localhost:5173`.
+
+  When deploying to Render (or any hosting provider) use your Render app URL instead
+  (for example: `https://your-app.onrender.com`). Also make sure to set the
+  required VITE_* environment variables in the Render dashboard so Firebase is
+  configured correctly in production.
 3. Click "Sign Up"
 4. Register a new account
 5. If successful, you'll be redirected to the dashboard!
