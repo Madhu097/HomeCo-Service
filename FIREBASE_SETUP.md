@@ -158,7 +158,7 @@ You can create these collections manually or they'll be created automatically wh
 ```
 
 ### Step 8: Test Your Setup
-1. Restart your dev server: `npm run dev`
+1. Restart your dev server: `npm run dev`npm
 2. Open the app locally at `http://localhost:5173`.
 
   When deploying to Render (or any hosting provider) use your Render app URL instead
