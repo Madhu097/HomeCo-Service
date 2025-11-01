@@ -29,6 +29,30 @@ A fully responsive and modern home services booking platform built with React, T
 - **Notifications**: React Toastify
 - **Build Tool**: Vite
 
+## 🌐 Deployment to Render
+
+1. Create a new **Static Site** in Render
+2. Connect your GitHub repository
+3. Configure the build settings:
+   - Build Command: `npm install --legacy-peer-deps && npm run build`
+   - Publish Directory: `dist`
+
+4. Set up environment variables in Render dashboard:
+   ```
+   VITE_FIREBASE_API_KEY=your_api_key
+   VITE_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+   VITE_FIREBASE_PROJECT_ID=your_project_id
+   VITE_FIREBASE_STORAGE_BUCKET=your_bucket.appspot.com
+   VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+   VITE_FIREBASE_APP_ID=your_app_id
+   ```
+
+5. Deploy! Your site will be available at `https://your-app-name.onrender.com`
+
+> **Important**: Add your Render deployment URL to Firebase Auth authorized domains in the Firebase Console.
+
+```
+
 ## 📦 Installation
 
 1. **Clone the repository**
