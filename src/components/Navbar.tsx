@@ -46,10 +46,10 @@ const Navbar = () => {
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="flex items-center space-x-2"
+              className="flex items-center space-x-3"
             >
-              <Home className="h-8 w-8 text-primary-600" />
-              <span className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent">
+              <img src="/logo.png" alt="HomeCo" className="h-12 w-auto object-contain" />
+              <span className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent hidden sm:block">
                 HomeCo
               </span>
             </motion.div>
@@ -66,7 +66,13 @@ const Navbar = () => {
             <Link to="/services" className="text-gray-700 hover:text-primary-600 transition-colors font-medium">
               Services
             </Link>
-            
+            <Link to="/about" className="text-gray-700 hover:text-primary-600 transition-colors font-medium">
+              About
+            </Link>
+            <Link to="/contact" className="text-gray-700 hover:text-primary-600 transition-colors font-medium">
+              Contact
+            </Link>
+
             {currentUser ? (
               <>
                 <Link to="/dashboard" className="text-gray-700 hover:text-primary-600 transition-colors font-medium flex items-center space-x-1">
@@ -169,7 +175,21 @@ const Navbar = () => {
               >
                 Services
               </Link>
-              
+              <Link
+                to="/about"
+                onClick={() => setIsOpen(false)}
+                className="text-gray-700 hover:text-primary-600 transition-colors font-medium"
+              >
+                About
+              </Link>
+              <Link
+                to="/contact"
+                onClick={() => setIsOpen(false)}
+                className="text-gray-700 hover:text-primary-600 transition-colors font-medium"
+              >
+                Contact
+              </Link>
+
               {currentUser ? (
                 <>
                   <Link
@@ -199,7 +219,7 @@ const Navbar = () => {
                       </Link>
                     </>
                   )}
-                  
+
                   <div className="pt-4 border-t border-gray-200">
                     <Link
                       to="/profile"

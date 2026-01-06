@@ -15,6 +15,8 @@ import ProfilePage from './pages/ProfilePage';
 import AddServicePage from './pages/AddServicePage';
 import MyServicesPage from './pages/MyServicesPage';
 import EditServicePage from './pages/EditServicePage';
+import AboutPage from './pages/AboutPage';
+import ContactPage from './pages/ContactPage';
 
 function App() {
   return (
@@ -33,6 +35,8 @@ function App() {
               <Route path="/login" element={<LoginPage />} />
               <Route path="/signup" element={<SignupPage />} />
               <Route path="/services" element={<ServicesPage />} />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/contact" element={<ContactPage />} />
               <Route
                 path="/dashboard"
                 element={

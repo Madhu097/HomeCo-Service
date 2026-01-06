@@ -62,10 +62,10 @@ const Footer = () => {
           <div>
             <h3 className="text-white font-semibold mb-4">Popular Services</h3>
             <ul className="space-y-2">
-              <li className="hover:text-primary-400 transition-colors cursor-pointer">Carpentry</li>
-              <li className="hover:text-primary-400 transition-colors cursor-pointer">Plumbing</li>
-              <li className="hover:text-primary-400 transition-colors cursor-pointer">Electrical</li>
-              <li className="hover:text-primary-400 transition-colors cursor-pointer">Cleaning</li>
+              <li><Link to="/services?category=Cleaning" className="hover:text-primary-400 transition-colors">Cleaning</Link></li>
+              <li><Link to="/services?category=Plumbing" className="hover:text-primary-400 transition-colors">Plumbing</Link></li>
+              <li><Link to="/services?category=Electrical" className="hover:text-primary-400 transition-colors">Electrical</Link></li>
+              <li><Link to="/services?category=Painting" className="hover:text-primary-400 transition-colors">Painting</Link></li>
             </ul>
           </div>
 

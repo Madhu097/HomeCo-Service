@@ -33,230 +33,148 @@ const HomePage = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section - Modern & Trendy */}
-      <section className="relative bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 text-white overflow-hidden min-h-[90vh] flex items-center">
-        {/* Geometric Background Pattern */}
-        <div className="absolute inset-0 opacity-10">
-          <div className="w-full h-full" style={{
-            backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(255,255,255,0.1) 0%, transparent 50%)',
-            backgroundSize: '100% 100%'
-          }}></div>
+      <section className="relative bg-white overflow-hidden min-h-[90vh] flex items-center">
+        {/* Abstract Background Shapes */}
+        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+          <div className="absolute top-0 right-0 -mr-20 -mt-20 w-[800px] h-[800px] bg-gradient-to-br from-primary-100/40 to-purple-100/40 rounded-full blur-3xl opacity-70"></div>
+          <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-[600px] h-[600px] bg-gradient-to-tr from-blue-100/40 to-teal-100/40 rounded-full blur-3xl opacity-70"></div>
+
+          <motion.div
+            animate={{
+              y: [0, 30, 0],
+              x: [0, 20, 0],
+              scale: [1, 1.1, 1]
+            }}
+            transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+            className="absolute top-1/4 right-1/3 w-64 h-64 bg-yellow-100/30 rounded-full blur-2xl"
+          />
         </div>
-        
-        {/* Floating geometric shapes - CSS only for better performance */}
-        <div className="absolute inset-0 pointer-events-none">
-          <motion.div
-            animate={{ y: [0, -20, 0], rotate: [0, 5, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-20 left-[10%] w-20 h-20 bg-white/10 rounded-lg backdrop-blur-sm"
-          ></motion.div>
-          
-          <motion.div
-            animate={{ y: [0, 20, 0], rotate: [0, -5, 0] }}
-            transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-40 right-[15%] w-24 h-24 bg-white/10 rounded-full backdrop-blur-sm"
-          ></motion.div>
-          
-          <motion.div
-            animate={{ y: [0, -15, 0], scale: [1, 1.1, 1] }}
-            transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-32 left-[15%] w-20 h-20 bg-white/10 rounded-lg backdrop-blur-sm transform rotate-45"
-          ></motion.div>
-        </div>
-        
+
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
             {/* Left Content */}
             <motion.div
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="space-y-8 text-center lg:text-left"
+              transition={{ duration: 0.8, ease: "easeOut" }}
+              className="space-y-8 text-center lg:text-left z-10"
             >
-              {/* Main Heading */}
+
+
               <motion.h1
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
-                className="text-5xl md:text-7xl font-bold leading-tight"
+                className="text-5xl md:text-7xl font-extrabold leading-tight text-gray-900 tracking-tight"
               >
-                Professional
+                Simplify Your
                 <br />
-                <span className="relative inline-block">
-                  <span className="bg-gradient-to-r from-blue-200 via-white to-purple-200 bg-clip-text text-transparent">
-                    Home Services
-                  </span>
-                  <motion.div
-                    className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full"
-                    initial={{ scaleX: 0 }}
-                    animate={{ scaleX: 1 }}
-                    transition={{ delay: 0.8, duration: 0.6 }}
-                  />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-purple-600">
+                  Home Living
                 </span>
-                <br />
-                At Your Doorstep
               </motion.h1>
 
               <motion.p
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.5, duration: 0.8 }}
-                className="text-xl md:text-2xl text-blue-100 leading-relaxed"
-              >
-                Book trusted, verified professionals for all your home service needs. 
-                <span className="font-semibold text-white"> Quick, reliable, and hassle-free.</span>
-              </motion.p>
-
-              {/* CTA Buttons */}
-              <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.7 }}
-                className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+                transition={{ delay: 0.5, duration: 0.8 }}
+                className="text-xl md:text-2xl text-gray-600 leading-relaxed max-w-lg mx-auto lg:mx-0"
               >
-                <motion.button
-                  whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(0,0,0,0.3)" }}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => navigate('/services')}
-                  className="group bg-white text-primary-600 hover:bg-gray-50 font-bold py-4 px-8 rounded-xl transition-all flex items-center justify-center space-x-2 shadow-xl"
-                >
-                  <span>Browse Services</span>
-                  <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                </motion.button>
-                
-                <motion.button
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => navigate('/signup')}
-                  className="border-2 border-white/50 text-white hover:bg-white/10 backdrop-blur-sm font-bold py-4 px-8 rounded-xl transition-all"
-                >
-                  Get Started Free
-                </motion.button>
+                Connect with verified professionals for all your home maintenance needs. Fast, reliable, and secure.
+              </motion.p>
+
+              {/* Search Bar - Integrated in Hero Left */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.7, duration: 0.8 }}
+                className="pt-4"
+              >
+                <form onSubmit={handleSearch} className="relative max-w-md mx-auto lg:mx-0">
+                  <div className="flex items-center bg-white rounded-full shadow-xl border border-gray-100 p-2 transform transition-all hover:scale-[1.02]">
+                    <div className="pl-4 text-gray-400">
+                      <Search className="h-6 w-6" />
+                    </div>
+                    <input
+                      type="text"
+                      placeholder="What do you need help with?"
+                      value={searchQuery}
+                      onChange={(e) => setSearchQuery(e.target.value)}
+                      className="w-full px-4 py-3 outline-none text-gray-800 placeholder-gray-400 bg-transparent text-lg"
+                    />
+                    <button
+                      type="submit"
+                      className="bg-primary-600 hover:bg-primary-700 text-white rounded-full p-3 transition-colors shadow-lg"
+                    >
+                      <ArrowRight className="h-6 w-6" />
+                    </button>
+                  </div>
+                  <div className="mt-4 flex flex-wrap gap-3 justify-center lg:justify-start text-sm text-gray-500">
+                    <span className="hidden sm:inline">Popular:</span>
+                    <button type="button" onClick={() => navigate('/services?category=Cleaning')} className="hover:text-primary-600 underline">Cleaning</button>
+                    <button type="button" onClick={() => navigate('/services?category=Plumbing')} className="hover:text-primary-600 underline">Plumbing</button>
+                    <button type="button" onClick={() => navigate('/services?category=Electrical')} className="hover:text-primary-600 underline">Electrical</button>
+                  </div>
+                </form>
               </motion.div>
 
-              {/* Trust Indicators */}
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.9 }}
-                className="flex items-center gap-8 justify-center lg:justify-start text-sm"
-              >
-                <div className="flex items-center space-x-2">
-                  <CheckCircle className="h-5 w-5 text-green-400" />
-                  <span>Verified Pros</span>
-                </div>
-                <div className="flex items-center space-x-2">
-                  <CheckCircle className="h-5 w-5 text-green-400" />
-                  <span>Same-day Service</span>
-                </div>
-                <div className="flex items-center space-x-2">
-                  <CheckCircle className="h-5 w-5 text-green-400" />
-                  <span>Best Price</span>
-                </div>
-              </motion.div>
+
             </motion.div>
 
             {/* Right Illustration */}
             <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8, delay: 0.3 }}
-              className="relative hidden lg:block"
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1, delay: 0.2 }}
+              className="relative hidden lg:block z-10"
             >
-              <motion.div
-                animate={{ 
-                  y: [0, -15, 0],
-                }}
-                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-                className="relative z-10"
-              >
-                <img 
-                  src="/hero-professional.svg" 
-                  alt="Professional Home Services" 
-                  className="w-full h-auto drop-shadow-2xl"
-                />
-              </motion.div>
-              
-              {/* Floating service cards */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 1, duration: 0.5 }}
-                className="absolute -left-10 top-20 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-2xl"
-              >
-                <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center">
-                    <Search className="h-6 w-6 text-white" />
-                  </div>
-                  <div>
-                    <p className="text-gray-800 font-bold text-sm">Quick Booking</p>
-                    <p className="text-gray-500 text-xs">In 2 minutes</p>
-                  </div>
-                </div>
-              </motion.div>
+              <div className="relative">
+                <motion.div
+                  animate={{ y: [0, -20, 0] }}
+                  transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+                  className="relative z-20"
+                >
+                  <img
+                    src="/hero-modern.png"
+                    alt="Modern Home Services"
+                    className="w-full h-auto drop-shadow-2xl rounded-2xl"
+                  />
+                </motion.div>
 
-              <motion.div
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 1.2, duration: 0.5 }}
-                className="absolute -right-10 bottom-32 bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-2xl"
-              >
-                <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center">
-                    <CheckCircle className="h-6 w-6 text-white" />
+                {/* Floating Elements */}
+                <motion.div
+                  animate={{ y: [0, 15, 0], x: [0, 5, 0] }}
+                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+                  className="absolute -top-10 -right-10 bg-white p-4 rounded-2xl shadow-xl z-30 flex items-center gap-3 animate-float"
+                >
+                  <div className="p-2 bg-green-100 rounded-lg">
+                    <CheckCircle className="h-6 w-6 text-green-600" />
                   </div>
                   <div>
-                    <p className="text-gray-800 font-bold text-sm">4.9★ Rating</p>
-                    <p className="text-gray-500 text-xs">5000+ Reviews</p>
+                    <p className="font-bold text-gray-800">Verified Pro</p>
+                    <p className="text-xs text-gray-500">Background Checked</p>
                   </div>
-                </div>
-              </motion.div>
+                </motion.div>
+
+                <motion.div
+                  animate={{ y: [0, -15, 0], x: [0, -5, 0] }}
+                  transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1 }}
+                  className="absolute -bottom-5 -left-10 bg-white p-4 rounded-2xl shadow-xl z-30 flex items-center gap-3"
+                >
+                  <div className="p-2 bg-blue-100 rounded-lg">
+                    <Calendar className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <div>
+                    <p className="font-bold text-gray-800">Easy Booking</p>
+                    <p className="text-xs text-gray-500">Schedule in seconds</p>
+                  </div>
+                </motion.div>
+
+                {/* Decorative blob behind */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-primary-200 to-purple-200 rounded-full blur-3xl opacity-50 transform scale-110 -z-10"></div>
+              </div>
             </motion.div>
           </div>
-
-          {/* Search Bar - Below Hero Content */}
-          <motion.form
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1, duration: 0.8 }}
-            onSubmit={handleSearch}
-            className="max-w-5xl mx-auto mt-16"
-          >
-            <div className="bg-white/95 backdrop-blur-lg rounded-2xl shadow-2xl p-4 md:p-6 flex flex-col md:flex-row gap-4 border border-white/20">
-              <div className="flex-1 flex items-center border-b md:border-b-0 md:border-r border-gray-200 pb-4 md:pb-0 md:pr-4">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary-100 to-primary-200 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
-                  <Search className="h-6 w-6 text-primary-600" />
-                </div>
-                <input
-                  type="text"
-                  placeholder="What service do you need?"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full outline-none text-gray-800 placeholder-gray-500 text-lg bg-transparent"
-                />
-              </div>
-              <div className="flex-1 flex items-center pb-4 md:pb-0">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary-100 to-primary-200 rounded-xl flex items-center justify-center mr-4 flex-shrink-0">
-                  <Search className="h-6 w-6 text-primary-600" />
-                </div>
-                <input
-                  type="text"
-                  placeholder="Enter your location"
-                  value={location}
-                  onChange={(e) => setLocation(e.target.value)}
-                  className="w-full outline-none text-gray-800 placeholder-gray-500 text-lg bg-transparent"
-                />
-              </div>
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                type="submit"
-                className="bg-gradient-to-r from-primary-600 to-primary-700 hover:from-primary-700 hover:to-primary-800 text-white font-bold py-4 px-8 rounded-xl transition-all flex items-center justify-center space-x-2 shadow-lg"
-              >
-                <span>Search</span>
-                <ArrowRight className="h-5 w-5" />
-              </motion.button>
-            </div>
-          </motion.form>
         </div>
       </section>
 
