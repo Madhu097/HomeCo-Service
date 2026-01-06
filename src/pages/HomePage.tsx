@@ -7,12 +7,11 @@ import { services } from '../data/services';
 
 const HomePage = () => {
   const [searchQuery, setSearchQuery] = useState('');
-  const [location, setLocation] = useState('');
   const navigate = useNavigate();
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
-    navigate(`/services?search=${searchQuery}&location=${location}`);
+    navigate(`/services?search=${searchQuery}`);
   };
 
   const container = {

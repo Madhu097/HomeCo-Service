@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Home, LogOut, User, LayoutDashboard, Briefcase, Plus } from 'lucide-react';
+import { Menu, X, LogOut, User, LayoutDashboard, Briefcase, Plus } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { toast } from 'react-toastify';
 
